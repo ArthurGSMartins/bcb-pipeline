@@ -1,0 +1,10 @@
+name: bcb
+version: "1.0.0"
+profile: bcb
+model-paths: ["models"]
+models:
+  bcb:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

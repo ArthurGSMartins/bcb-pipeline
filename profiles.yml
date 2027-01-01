@@ -1,0 +1,6 @@
+bcb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/bcb.duckdb
